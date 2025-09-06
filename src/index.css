@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/utilities" layer(utilities);
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* Primary Color System */
+  --primary: rgb(236, 72, 153);
+  --primary-hover: rgb(219, 39, 119);
+  --primary-light: rgba(236, 72, 153, 0.1);
+  --primary-shadow: rgba(236, 72, 153, 0.25);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: white;
+  color: rgb(15, 23, 42);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Clean scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(241, 245, 249);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(203, 213, 225);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Monaco Editor container */
+.monaco-editor-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Component styles */
+@layer components {
+  .btn-primary {
+    background: var(--primary);
+    @apply text-white px-6 py-3 rounded-lg font-medium shadow-md transition-colors duration-200;
+  }
+  .btn-primary:hover {
+    background: var(--primary-hover);
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-gray-700 px-6 py-3 rounded-lg font-medium border border-gray-300 shadow-sm hover:bg-gray-50 transition-colors duration-200;
+  }
+  
+  .input-field {
+    @apply bg-white border border-gray-300 text-gray-900 placeholder-gray-500 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 focus:border-transparent transition-all duration-200;
+  }
+}
+
+/* Animation utilities */
+@layer utilities {
+  .animate-in {
+    animation-fill-mode: both;
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  .duration-300 {
+    animation-duration: 0.3s;
+  }
+  
+  .duration-500 {
+    animation-duration: 0.5s;
+  }
+}
+
+/* Responsive mobile width handling */
+@media (max-width: 767px) {
+  [data-mobile-width="100%"] {
+    width: 100% !important;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
