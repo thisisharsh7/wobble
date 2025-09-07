@@ -248,12 +248,12 @@ function App() {
       <div className="max-w-[1440px] mx-auto w-full h-full flex flex-col overflow-hidden">
         {/* Header with API Setup */}
         <header className="bg-white border-b border-gray-100">
-          <div className="flex items-center justify-between px-4 py-1.5">
-            <div className="flex items-center space-x-1.5">
-              <Palette className="h-6 w-6" style={{ color: 'var(--primary)' }} />
+          <div className="flex items-center justify-between px-4 py-0.2">
+            <div className="flex items-center space-x-1 justify-center">
+              <Palette className="h-8 w-8" style={{ color: 'var(--primary)' }} />
               <div>
-                <h1 className="text-sm lg:text-base font-semibold text-gray-900">Wobble</h1>
-                <p className="text-xs lg:text-sm text-gray-500 leading-none">AI Generator</p>
+                <h1 className="text-lg lg:text-lg font-semibold text-gray-900">Wobble</h1>
+                <p className="text-sm lg:text-xs text-gray-500 leading-none mt-[-14px] ml-[-8px]">AI Generator</p>
               </div>
             </div>
             <div className="flex items-center space-x-2">
