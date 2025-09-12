@@ -1,0 +1,28 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#be185d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- Wobble logo -->
+  <g transform="translate(100, 100)">
+    <path d="M60 100L120 400L240 100L360 400L420 100" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="80" cy="60" r="12" fill="white" opacity="0.9"/>
+    <circle cx="400" cy="60" r="12" fill="white" opacity="0.9"/>
+    <circle cx="240" cy="440" r="12" fill="white" opacity="0.9"/>
+  </g>
+  
+  <!-- Title text -->
+  <text x="600" y="250" fill="white" font-family="Arial, sans-serif" font-size="72" font-weight="bold" text-anchor="middle">Wobble</text>
+  <text x="600" y="320" fill="white" font-family="Arial, sans-serif" font-size="36" font-weight="normal" text-anchor="middle" opacity="0.9">AI Landing Page Generator</text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="420" fill="white" font-family="Arial, sans-serif" font-size="28" font-weight="normal" text-anchor="middle" opacity="0.8">Create Professional Pages in Seconds</text>
+  
+  <!-- Features -->
+  <text x="600" y="490" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" opacity="0.7">13 Themes • AI Chat • Mobile Responsive • Free Tiers</text>
+</svg>
