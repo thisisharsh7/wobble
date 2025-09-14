@@ -1,4 +1,4 @@
-# CCUX Web - Prompt System & Internal Architecture
+`# CCUX Web - Prompt System & Internal Architecture
 
 ## 🧠 Overview
 

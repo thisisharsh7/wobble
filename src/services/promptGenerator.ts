@@ -87,7 +87,7 @@ function getThemeInstructions(theme: string): string {
     terminal: 'CLI-inspired design with monospace fonts, dark backgrounds, and green/cyan accents. Emulate command-line aesthetics.',
     aesthetic: 'Retro-futuristic design with Y2K and vaporwave styling. Use gradients, neon colors, and nostalgic elements.',
     dark: 'Modern dark theme optimized for reduced eye strain. Use dark backgrounds with light text and subtle accent colors.',
-    vibrant: 'Colorful, energetic design with bold color combinations and high visual impact. Use saturated colors and dynamic layouts.',
+    vibrant: 'Ultra-colorful, energetic design with rainbow gradients, neon accents, and explosive color combinations. Use holographic effects, iridescent backgrounds, color-shifting animations, and maximum saturation. Create visual impact with rainbow text effects, colorful glassmorphism, and vibrant shadow effects.',
     sustainable: 'Nature-inspired design with earth tones and eco-conscious messaging. Use greens, browns, and natural imagery.',
     data: 'Information-dense design optimized for dashboards and analytics. Use clean charts, organized data, and functional layouts.',
     illustrated: 'Hand-drawn, custom illustration-driven design. Use organic shapes, artistic elements, and creative visual storytelling.'

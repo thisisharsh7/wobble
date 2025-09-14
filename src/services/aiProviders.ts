@@ -107,7 +107,7 @@ export const aiProviders: Record<ProviderType, AIProvider> = {
     },
     testConnection: async (key: string): Promise<TestConnectionResult> => {
       try {
-        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${key}`, {
+        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${key}`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
@@ -129,7 +129,7 @@ export const aiProviders: Record<ProviderType, AIProvider> = {
       }
     },
     generateContent: async (prompt: string, apiKey: string): Promise<string> => {
-      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${apiKey}`, {
+      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
